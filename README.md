@@ -166,6 +166,14 @@ When a new device is detected, you receive a Telegram message:
 
 ---
 
+
+### Screenshot
+
+![Telegram alert](assets/telegram-alert.png)
+
+
+---
+
 ## File Structure
 
 ```
